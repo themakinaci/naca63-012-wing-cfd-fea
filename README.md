@@ -6,7 +6,9 @@ Rectangular NACA 63-012 wing at Re = 5×10⁵, α = 5°: Fluent RANS (k-ω SST) 
 
 Bir dikdörtgen kanadın 3B akış analizi (Fluent, k-ω SST) ve bu akıştan gelen basınçla yapılan yapısal analizi (Mechanical, 2 mm alüminyum kabuk). Sonuçlar XFLR5 ile karşılaştırıldı. Mesh kurulumu, çözüm ve son işlem script/journal ile yapıldı. Her sayının kaynağı olan log ve transcript dosyaları depoda.
 
-![Kanat yüzey basıncı](cfd/gorseller/ince_p_kanat.png)
+![Analiz akışı: mesh, sınır tabakası, hız, yüzey basıncı, aktarılan basınç, deformasyon, gerilme](animasyon/analiz_akisi.gif)
+
+*İnce mesh sonuçları: mesh, sınır tabakası, hız, yüzey basıncı, basıncın yapıya aktarılması, toplam deformasyon, eşdeğer gerilme.*
 
 ## İş akışı
 
@@ -120,6 +122,7 @@ yapisal/           SpaceClaim, Workbench ve Mechanical scriptleri, kabuk geometr
   sonuc/           Mechanical sonuç metinleri
 xflr5/             XFLR5 projesi, 2B ve 3B polarlar, görseller
 kontrol/           el hesabı (el_hesabi.py), yakınsama grafikleri (yakinsama.py)
+animasyon/         README'deki GIF ve onu üreten script (analiz_akisi.py)
 otomasyon/         çalıştırmaları sıraya koyan bash scriptleri ve zaman logu
 ```
 
